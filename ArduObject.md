@@ -12,7 +12,7 @@ bool isEnabled;
 ArduObject()
 ```
 
-2. `Update()`. This method will be called once every frame if `isEnabled` is `true`.
+2. `Update()`. This method will be called once every frame.
 ```
 virtual void Update(ArduEngine &engine)
 ```
