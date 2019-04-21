@@ -1,5 +1,3 @@
-# ArduScene
-
 ## Variable
 1. ID of the current scene
 ```
