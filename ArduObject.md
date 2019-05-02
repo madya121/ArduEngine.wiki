@@ -9,7 +9,7 @@ bool isEnabled;
 
 1. Constructor.
 ```
-ArduObject()
+ArduObject(ArduEngine &engine)
 ```
 
 2. `Update()`. This method will be called once every frame.
